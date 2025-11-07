@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚽ FIFA 2026 Prediction Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body>
+    <div id="dashboard-container">
+        <aside id="sidebar">
+            <h1 class="logo">FIFA 2026 AI</h1>
+            <nav>
+                <button class="nav-link active" data-page="home">🏠 Home</button>
+                <button class="nav-link" data-page="predictions">🎯 Match Predictions</button>
+                <button class="nav-link" data-page="simulator">🏆 Tournament Simulator</button>
+                <button class="nav-link" data-page="analytics">📊 Team Analytics</button>
+                <button class="nav-link" data-page="explorer">🔍 Data Explorer</button>
+            </nav>
+            <div class="sidebar-footer">
+                <button id="refresh-data-btn" class="primary-btn">🔄 Refresh Data</button>
+                <div class="about-section">
+                    <h4>About</h4>
+                    <p>Powered by XGBoost, Monte Carlo, and Real FIFA Data.</p>
+                </div>
+            </div>
+        </aside>
+
+        <main id="main-content">
+            <header>
+                <h2 id="page-header">⚽ FIFA 2026 World Cup Prediction System</h2>
+                <p class="subtitle">Real-time AI predictions powered by data.</p>
+            </header>
+
+            <section id="home-page" class="page-content active-page"></section>
+            <section id="predictions-page" class="page-content"></section>
+            <section id="simulator-page" class="page-content"></section>
+            <section id="analytics-page" class="page-content"></section>
+            <section id="explorer-page" class="page-content"></section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
